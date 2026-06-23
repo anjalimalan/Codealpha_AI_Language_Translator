@@ -54,16 +54,16 @@ Anjali Malan
 
 ### Home Screen
 
-![Home Screen](screenshots/home_page.png)
+![Home Screen](home_page.png)
 
 ### Home Screen (Alternative View)
 
-![Home Screen 2](screenshots/home_page2.png)
+![Home Screen 2](home_page2.png)
 
 ### Translation Demo
 
-![Translation Demo](screenshots/translation_demo_v1.png)
+![Translation Demo](translation_demo_v1.png)
 
 ### Translation Demo (Hindi Output)
 
-![Translation Demo 2](screenshots/translation_demo_v2.png)
+![Translation Demo 2](translation_demo_v2.png)
